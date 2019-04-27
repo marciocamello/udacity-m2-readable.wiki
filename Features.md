@@ -1,5 +1,3 @@
-# Features
-
 * List post categories
 
    - All <br>
