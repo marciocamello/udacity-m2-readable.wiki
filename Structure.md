@@ -1,5 +1,3 @@
-# Structure
-
 ```
 api
 ├── README.md - This file.
